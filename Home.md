@@ -258,19 +258,4 @@ window.addEventListener('DOMContentLoaded', init);
 }
 # Coaches + 2026 Recruits Website
 
-Static site showing:
-- 10 current college football coaches and contact info
-- Top 10 recruits by position (Class of 2026) for QB, EDGE, OL, DL, WR, RB, LB
-
-## Setup
-1. Create a GitHub repository (e.g. `football-profile`).
-2. Copy these files into it.
-3. Commit & push.
-4. Go to Settings → Pages → enable Pages from `main` branch → `/root`.
-5. Your site will be live at:
-   `https://<your-username>.github.io/football-profile/`
-
-## Updating
-- Edit `data/coaches.json` to change coaches.
-- Edit `data/recruits.json` to add top 10 recruits for each position.
 
